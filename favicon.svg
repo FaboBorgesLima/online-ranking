@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a855f7" />
+      <stop offset="1" stop-color="#4f46e5" />
+    </linearGradient>
+    <linearGradient id="bars" x1="18" y1="20" x2="46" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f5d0fe" />
+      <stop offset="1" stop-color="#e9d5ff" />
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#bg)" />
+  <path d="M17 44C17 42.8954 17.8954 42 19 42H24C25.1046 42 26 42.8954 26 44V47C26 48.1046 25.1046 49 24 49H19C17.8954 49 17 48.1046 17 47V44Z" fill="url(#bars)" />
+  <path d="M28 36C28 34.8954 28.8954 34 30 34H35C36.1046 34 37 34.8954 37 36V47C37 48.1046 36.1046 49 35 49H30C28.8954 49 28 48.1046 28 47V36Z" fill="url(#bars)" />
+  <path d="M39 29C39 27.8954 39.8954 27 41 27H46C47.1046 27 48 27.8954 48 29V47C48 48.1046 47.1046 49 46 49H41C39.8954 49 39 48.1046 39 47V29Z" fill="url(#bars)" />
+  <path d="M40.9328 14.75L42.3559 17.6334L45.5389 18.0959C46.1281 18.1815 46.3634 18.9056 45.9368 19.3215L43.6348 21.5654L44.1781 24.7355C44.2788 25.3222 43.6627 25.7698 43.1357 25.4928L40.2896 23.9964L37.4434 25.4928C36.9164 25.7698 36.3003 25.3222 36.401 24.7355L36.9443 21.5654L34.6423 19.3215C34.2158 18.9056 34.4511 18.1815 35.0402 18.0959L38.2232 17.6334L39.6464 14.75C39.9098 14.2162 40.6693 14.2162 40.9328 14.75Z" fill="#fde68a" />
+</svg>
